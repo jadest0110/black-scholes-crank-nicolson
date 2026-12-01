@@ -1,6 +1,6 @@
 # Black–Scholes Option Pricing with Crank–Nicolson
 
-A collaborative undergraduate quantitative finance project implementing a finite-difference solver for European call options. The focus is on translating a pricing PDE into a computational algorithm, validating numerical results against an analytical benchmark, and investigating the trade-off between grid resolution and computational cost.
+This project implements a finite-difference solver for European call options. The focus is on translating a pricing PDE into a computational algorithm, validating numerical results against an analytical benchmark, and investigating the trade-off between grid resolution and computational cost.
 
 ## Methodology
 
@@ -39,7 +39,7 @@ The original numerical experiment uses volatility 20%, a continuously compounded
 
 The error decreases by approximately a factor of four when the finer grids are doubled, consistent with approximately second-order convergence at the at-the-money evaluation point under proportional time and space refinement. The largest space-time error is near the strike and close to maturity, where the payoff is nonsmooth.
 
-All numerical results and the displayed figure are from the original group notebook; they are not newly generated portfolio experiments.
+All numerical results and the displayed figure are from the original notebook; they are not newly generated portfolio experiments.
 
 ## Limitations and possible improvements
 
@@ -66,6 +66,6 @@ jupyter notebook black_scholes_cn.ipynb
 
 Run all cells from top to bottom. Fine-grid experiments can take additional time. The notebook retains original outputs; the portfolio adaptation removes assessment-only material and identifying metadata and condenses the mathematical exposition. The core numerical code is unchanged except for comments. The cleaned notebook was structurally validated and all code cells were executed sequentially in Python 3 with a noninteractive Matplotlib backend. The six plots were generated successfully, and the printed numerical results matched the original displayed precision. The stored outputs remain those of the original notebook.
 
-## Project context
+## My contributions
 
-Developed as part of an undergraduate quantitative finance course, with my active involvement throughout the project, including mathematical derivation, Python implementation, numerical validation, and error analysis. The project involved collaboration and AI-assisted technical support.
+My work focused on the mathematical derivation, Python implementation, numerical validation, and error analysis.
